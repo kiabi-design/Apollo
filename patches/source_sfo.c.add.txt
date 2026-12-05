@@ -1,0 +1,10 @@
+/* Add after sfo_get_param_value() in source/sfo.c */
+size_t sfo_get_param_max_length(sfo_context_t *in, const char *param) {
+    sfo_context_param_t *p;
+
+    p = sfo_context_get_param(in, param);
+    if (p != NULL)
+        return (size_t)p->max_length;
+
+    return 0;
+}

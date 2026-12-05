@@ -1,0 +1,2 @@
+/* Add next to sfo_get_param_value() declaration in include/sfo.h */
+size_t sfo_get_param_max_length(sfo_context_t *in, const char *param);
