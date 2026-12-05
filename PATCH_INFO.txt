@@ -1,0 +1,6 @@
+PS4 Save Manager — source patch package
+Base: bucanero/apollo-ps4 (main)
+Purpose: read-only PS4 save metadata inspection foundation.
+No upstream files are overwritten by this archive.
+No PKG is included.
+See docs/README_RU.md before integration.
